@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment / secrets
+.env
+.streamlit/secrets.toml
+
+# Local/cache files
+.pip_cache/
+.DS_Store
+
+# NLTK data
+nltk_data/
+
+# ML models
+models/
+
+# Sensitive files
+src/ca.pem
+src/cloud.py
+
+# Local/private data
+data/reviews.csv
+# Logs
+*.log
+# Local virtual environment
+opinion_AI/
